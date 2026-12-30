@@ -1,0 +1,6 @@
+{
+  "appId": "com.meyah.eldor",
+  "appName": "مياه الدور",
+  "webDir": "dist",
+  "plugins": {"SystemBars": {"insetsHandling": "disable", "style": "DARK"}}
+}

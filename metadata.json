@@ -1,0 +1,6 @@
+{
+  "name": "مياه الدور",
+  "description": "إدارة أدوار ري الأراضي الزراعية بدقة عالية دون إنترنت على أندرويد مع ساعتي القاهرة والتوقيت الغروبي (بعد أذان المغرب بـ 5 دقائق).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
